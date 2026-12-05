@@ -1,0 +1,96 @@
+.register-page {
+    display: flex;
+    min-height: 80vh;
+
+    .register-image {
+        flex: 1;
+        min-height: 600px;
+        position: relative;
+        display: flex;
+        align-items: flex-end;
+        justify-content: center;
+        background-color: #fff;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+
+        .register-quote {
+            position: relative;
+            text-align: center;
+            color: #262525;
+            padding: 20px 30px;
+
+            p {
+                font-size: 22px;
+                font-weight: 600;
+                margin-bottom: 6px;
+            }
+
+            span {
+                font-size: 14px;
+                opacity: 0.7;
+            }
+        }
+    }
+
+    .register-form-side {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 30px;
+        background: #fff;
+
+        .register-box {
+            width: 100%;
+            max-width: 400px;
+
+            .register-title {
+                font-weight: 700;
+                text-align: center;
+                margin-bottom: 8px;
+            }
+
+            .register-subtitle {
+                text-align: center;
+                color: #777;
+                font-size: 14px;
+                margin-bottom: 24px;
+            }
+
+
+            .password-wrapper {
+                position: relative;
+
+                .toggle-btn {
+                    position: absolute;
+                    right: 12px;
+                    top: 50%;
+                    transform: translateY(-50%);
+                    background: none;
+                    border: none;
+                    color: #3a3af0;
+                    font-size: 15px;
+                    cursor: pointer;
+                }
+            }
+
+            .register-btn {
+                background: #3a3af0;
+                color: #fff;
+                padding: 10px;
+
+                &:hover {
+                    background: #2c2cd0;
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 768px) {
+        .register-image {
+            display: none;
+        }
+    }
+}

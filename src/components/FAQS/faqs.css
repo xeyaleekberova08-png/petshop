@@ -1,0 +1,162 @@
+.faqs-page {
+    .hero-banner {
+        position: relative;
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        margin-bottom: 50px;
+        min-height: 340px;
+        padding: 100px 16px 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+
+        .mainimg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            object-fit: cover;
+            object-position: center;
+            z-index: 0;
+        }
+
+        .hero-overlay {
+            position: relative;
+            top: auto;
+            left: auto;
+            right: auto;
+            bottom: auto;
+            transform: none;
+            z-index: 1;
+            width: auto;
+            max-width: 100%;
+            padding: 22px 40px;
+            text-align: center;
+
+            h1 {
+                font-size: clamp(24px, 5vw, 38px);
+                font-weight: 800;
+                margin-bottom: 8px;
+                color: #1a1a1a;
+            }
+
+            p {
+                margin: 0;
+                font-size: 14px;
+                color: #333;
+
+                span {
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+
+    .accordion {
+        max-width: 800px;
+        margin: 0 auto 80px;
+        padding: 0 16px;
+
+        .accordion-item {
+            border: 1px solid #e5e5e5;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            overflow: hidden;
+
+            &:has(.accordion-button:not(.collapsed)) {
+                border-color: #f5a623;
+            }
+        }
+
+        .accordion-button {
+            padding: 18px 20px;
+            background: #fff;
+            color: #222;
+            font-size: 16px;
+            font-weight: 600;
+            box-shadow: none;
+
+            &:not(.collapsed) {
+                background: #fff8e8;
+                color: #222;
+            }
+
+            &:focus {
+                box-shadow: none;
+                border-color: #f5a623;
+            }
+        }
+
+        .accordion-body {
+            padding: 16px 20px 20px;
+            color: #555;
+            line-height: 1.6;
+        }
+    }
+}
+
+[data-theme="dark"] {
+    .faqs-page {
+        .hero-banner .hero-overlay {
+            background-color: rgba(18, 20, 26, 0.75);
+
+            h1,
+            p {
+                color: #f3f4f6;
+            }
+        }
+
+        .accordion {
+            .accordion-item {
+                border-color: #3a4050 !important;
+
+                &:has(.accordion-button:not(.collapsed)) {
+                    border-color: #ffc800 !important;
+                }
+            }
+
+            .accordion-button {
+                background-color: #1f242d !important;
+                color: #f3f4f6 !important;
+
+                &:not(.collapsed) {
+                    background-color: #2a2f3a !important;
+                }
+            }
+
+            .accordion-body {
+                background-color: #1f242d !important;
+                color: #d1d5db !important;
+            }
+        }
+    }
+}
+
+@media (max-width: 991px) {
+    .faqs-page .hero-banner {
+        min-height: 300px;
+        padding-top: 150px;
+    }
+}
+
+@media (max-width: 575px) {
+    .faqs-page {
+        .hero-banner {
+            min-height: 260px;
+            padding: 150px 12px 24px;
+            margin-bottom: 30px;
+
+            .hero-overlay {
+                padding: 14px 20px;
+            }
+        }
+
+        .accordion .accordion-button {
+            padding: 14px 16px;
+            font-size: 15px;
+        }
+    }
+}

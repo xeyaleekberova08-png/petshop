@@ -1,0 +1,134 @@
+.cart-item {
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(209, 202, 202, 0.644);
+    padding: 30px;
+    border-radius: 15px;
+    transition: .4s;
+    gap: 30px;
+
+    &:hover {
+        transition: .4s;
+        box-shadow: 1px 4px 12px 5px #dbdad9a5;
+    }
+
+    .remove-btn {
+        border: none;
+        background: none;
+        color: #7e7d7d;
+        cursor: pointer;
+        transition: .3s;
+
+        &:hover {
+            color: #d33;
+        }
+    }
+
+    img {
+        width: 120px;
+        height: 120px;
+        padding: 5px;
+        border-radius: 15px;
+        object-fit: cover;
+        flex-shrink: 0;
+    }
+
+    .text {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        min-width: 0;
+    }
+}
+
+.cart-products {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.view {
+    border: none;
+    padding: 7px 15px;
+    border-radius: 20px;
+    width: 120px;
+    color: black;
+    text-align: center;
+    transition: .4s all ease-in;
+    background-color: #ffc800;
+    margin-left: auto;
+    text-decoration: none;
+    flex-shrink: 0;
+
+    &:hover {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 991px) {
+    .cart-item {
+        padding: 20px;
+        gap: 18px;
+
+        img {
+            width: 100px;
+            height: 100px;
+        }
+    }
+
+    .view {
+        width: 110px;
+    }
+}
+
+@media (max-width: 767px) {
+    .cart-products {
+        gap: 16px;
+    }
+
+    .cart-item {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 14px 16px;
+        padding: 18px;
+        position: relative;
+
+        .remove-btn {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+        }
+
+        img {
+            width: 88px;
+            height: 88px;
+        }
+
+        .text {
+            padding-right: 28px;
+        }
+    }
+
+    .view {
+        grid-column: 1 / -1;
+        width: 100%;
+        margin-left: 0;
+        padding: 10px 15px;
+
+        &:hover {
+            transform: none;
+        }
+    }
+}
+
+@media (max-width: 575px) {
+    .cart-item {
+        padding: 14px;
+        gap: 12px;
+
+        img {
+            width: 72px;
+            height: 72px;
+        }
+    }
+}

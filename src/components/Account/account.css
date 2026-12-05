@@ -1,0 +1,24 @@
+.container.account-page {
+    max-width: 500px;
+    padding-top: 130px;
+    padding-bottom: 60px;
+    min-height: 80vh;
+
+    .card {
+        border-radius: 15px;
+    }
+}
+
+@media (max-width: 991px) {
+    .container.account-page {
+        padding-top: 150px;
+    }
+}
+
+@media (max-width: 575px) {
+    .container.account-page {
+        padding-top: 140px;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
